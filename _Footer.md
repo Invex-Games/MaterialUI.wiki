@@ -1,3 +1,3 @@
-[Scripting Reference]()
+[Scripting Reference](https://github.com/InvexGames/MaterialUI/wiki/ScriptingReference)
 
-[Wiki Home]()
+[Wiki Home](https://github.com/InvexGames/MaterialUI/wiki/Home)
