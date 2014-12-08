@@ -1,4 +1,4 @@
-[Scripting Reference]()
+[Scripting Reference](https://github.com/InvexGames/MaterialUI/wiki/Scripting-Reference)
 
 ### Description
 A standard button that can be clicked in order to trigger an event. Includes Inkblots. Raised buttons include shadows.
