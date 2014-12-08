@@ -1,3 +1,5 @@
+[Scripting Reference]()
+
 ### Description
 A standard button that can be clicked in order to trigger an event. Includes Inkblots. Raised buttons include shadows.
 
