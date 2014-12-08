@@ -1,2 +1,2 @@
 # Core Components
-ButtonConfig
+[ButtonConfig](https://github.com/InvexGames/MaterialUI/wiki/ButtonConfig)
