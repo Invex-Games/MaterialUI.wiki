@@ -1,4 +1,4 @@
-### [Home](https://github.com/InvexGames/MaterialUI/wiki)
+[Home](https://github.com/InvexGames/MaterialUI/wiki)
 
 ## Controls
 
