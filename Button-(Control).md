@@ -1,3 +1,3 @@
-_(A raised button with default settings)_:
+_A raised button with default settings_:
 
 ![Button Image](http://i.imgur.com/v3eUjta.jpg)
