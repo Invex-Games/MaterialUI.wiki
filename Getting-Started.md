@@ -15,6 +15,7 @@ Then, select the MaterialUI package from wherever you downloaded it. Then, make 
 ![Select 'Import'](http://i.imgur.com/IeVrpoG.jpg)
 
 When freshly imported, your file structure should resemble something like this: ![this](http://i.imgur.com/6VGvFBH.jpg)
+
 (plus whatever else you've created/imported).
 
 ### Creating MaterialUI Controls
