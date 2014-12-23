@@ -6,6 +6,12 @@ If you haven't already checked out [Unity's new UI tutorials](http://unity3d.com
 
 ### Importing MaterialUI Into Your Project
 
-To import MaterialUI (and other Unity packages), simply click the 'Assets' menu, select 'Import Package', then 'Custom Package'. Then, select the MaterialUI package from wherever you downloaded it. Then, make sure all elements are selected and click 'Import'.
+To import MaterialUI (and other Unity packages), simply click the 'Assets' menu, select 'Import Package', then 'Custom Package'.
+
+[{IMAGE HERE}](http://)
+
+Then, select the MaterialUI package from wherever you downloaded it. Then, make sure all elements are selected and click 'Import'.
+
+[{IMAGE HERE}](http://)
 
 When freshly imported, your file structure should resemble something like [this {IMAGE HERE}](http://) (plus whatever else you've created/imported).
