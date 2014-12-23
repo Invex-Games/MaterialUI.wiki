@@ -32,7 +32,7 @@ _Checkbox examples:_
 **Check Image** - The Linked Image of the Check. This does not usually need to be changed.
 ***
 
-### Features
+### How-To
 
 **Resizing the Checkbox:**
 
