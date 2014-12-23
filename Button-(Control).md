@@ -51,4 +51,5 @@ It's fairly annoying to have to manually calculate and change the button's dimen
 **Manually resizing the Button:**
 
 If you want to manually resize the button, simply edit the RectTransform's _width_ and _height_ values of the top-most object of the Button control. You can also use the drag handles in the Scene View. Then, the Button's contents (usually Text or icon) can be resized separately.
+
 _**Note:** Shadows on Raised Round Buttons will have to be manually resized separately. (A feature to auto-resize these is in development)_
