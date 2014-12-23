@@ -4,5 +4,7 @@ If you've just downloaded MaterialUI, and are wondering what to do with it, you'
 
 If you haven't already checked out [Unity's new UI tutorials](http://unity3d.com/learn/tutorials/modules/beginner/ui), it's highly recommended to do so before starting with MaterialUI.
 
-### IMPORTING MATERIALUI INTO YOUR PROJECT
+### Importing MaterialUI into your project
+
+
 
