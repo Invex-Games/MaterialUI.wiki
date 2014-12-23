@@ -40,3 +40,5 @@ or
 
 2 - Right-clicking an object
 ![2 - Right-clicking an object](http://i.imgur.com/DANVePs.jpg)
+
+(If a canvas isn't selected and none exists, don't worry! One will be created.)
