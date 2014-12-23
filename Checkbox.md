@@ -3,9 +3,9 @@
 The Checkbox is a control that can be toggled to change a variable or call a function.
 The 'Toggle' (default name) object hosts the [uGUI Toggle component](http://docs.unity3d.com/Manual/script-Toggle.html) and the MaterialUI CheckboxConfig component. The CheckboxConfig component creates an InkblotsControl component at runtime and configures its settings to match that of the CheckboxConfig.
 
-_Checkbox examples:_
-
 ![Checkbox Image](http://i.imgur.com/UGx7itv.jpg)
+
+***
 
 ### Options
 
