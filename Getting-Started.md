@@ -33,4 +33,8 @@ Currently,  the core MaterialUI controls consist of:
 
 There are two ways to create these components...
 
-1. From Unity's top menu
+![1. Unity's top menu](http://i.imgur.com/vRfMs62.jpg)
+
+or
+
+![2. Right-clicking an object](http://i.imgur.com/DANVePs.jpg)
