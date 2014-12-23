@@ -22,6 +22,7 @@ A standard button that can be clicked in order to trigger an event. Includes Ink
 **highlightOnClick** (bool) – Does the button highlight when clicked? The highlight color is dictated by inkBlotColor
 ***
 **highlightOnHover** (bool) – Does the button highlight when hovered over?
+***
 **shadows **(array) – The shadows that this script controls
 ***
 **shadowNormalSize** (int, range(0,3) ) – The size of the shadows when the button is not being interacted with
