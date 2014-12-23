@@ -27,12 +27,20 @@ _Button examples:_
 
 **Highlight On Hover** - Does the button highlight upon pointer hover? Note: Overrides current 'Button' component's transition options.
 
-**Shadows** - The shadows attached to the button. Only applies to 'Rasied' Buttons or buttons with shadows. Usually does not need to be changed.
+**Shadows** - The shadows attached to the button. Only applies to 'Raised' Buttons or buttons with shadows. Usually does not need to be changed.
 
-**Shadow Normal Size** - The 'depth' of the button, or size of the shadows when not hovered/clicked. Only applies to 'Rasied' Buttons or buttons with shadows.
+**Shadow Normal Size** - The 'depth' of the button, or size of the shadows when not hovered/clicked. Only applies to 'Raised' Buttons or buttons with shadows.
 
-**Shadow Hover Size** - The 'depth' of the Button, or size of the shadows when hovered/clicked. Only applies to 'Rasied' Buttons or Buttons with shadows.
+**Shadow Hover Size** - The 'depth' of the Button, or size of the shadows when hovered/clicked. Only applies to 'Raised' Buttons or Buttons with shadows.
 
-### Layout / Extra Features
+***
 
-_stuff_
+To change Button contents:
+
+The contents of a button (Text, or an icon for Round Buttons) are located as a child of the 'Button Layer' (default name) component.
+
+***
+
+Auto-resizing the Button based on the Text contents:
+
+It's fairly annoying to have to manually calculate and change the button's dimensions every time, so a 'Snap Button To Text' component is attached (by default) to the top-most object of the Button control. Simply press the 'Snap' button to snap the Button to its Text content. Custom padding around the button can be defined, but is set to the _Material Design_ spec values by default.
