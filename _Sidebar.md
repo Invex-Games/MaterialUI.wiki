@@ -1,11 +1,11 @@
-## [Home](https://github.com/InvexGames/MaterialUI/wiki)
+### [Home](https://github.com/InvexGames/MaterialUI/wiki)
 
-### Controls
+## Controls
 
 [Button](https://github.com/InvexGames/MaterialUI/wiki/Button)
 
 [Checkbox](https://github.com/InvexGames/MaterialUI/wiki/Checkbox)
 
-### Tools and Features
+## Tools and Features
 
 ### Misc
