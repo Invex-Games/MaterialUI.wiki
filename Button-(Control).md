@@ -1,7 +1,7 @@
 ### Description and Uses
 
 The Button, like its uGUI counterpart, acts as a clickable control, usually containing text.
-The 'ButtonLayer (default name); object hosts the [http://docs.unity3d.com/Manual/script-Button.html](uGUI Button component) and the [https://github.com/InvexGames/MaterialUI/wiki/ButtonConfig](MaterialUI ButtonConfig component).
+The 'ButtonLayer (default name); object hosts the [uGUI Button component](http://docs.unity3d.com/Manual/script-Button.html) and the [https://github.com/InvexGames/MaterialUI/wiki/ButtonConfig](MaterialUI ButtonConfig component).
 
 _Button examples:_
 
