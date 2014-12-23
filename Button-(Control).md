@@ -32,6 +32,7 @@ _Button examples:_
 **Shadow Normal Size** - The 'depth' of the button, or size of the shadows when not hovered/clicked. Only applies to 'Raised' Buttons or buttons with shadows.
 ***
 **Shadow Hover Size** - The 'depth' of the Button, or size of the shadows when hovered/clicked. Only applies to 'Raised' Buttons or Buttons with shadows.
+***
 
 ### Features
 
@@ -44,6 +45,8 @@ The contents of a button (Text, or an icon for Round Buttons) are located as a c
 **Auto-resizing the Button based on the Text contents:**
 
 It's fairly annoying to have to manually calculate and change the button's dimensions every time, so a 'Snap Button To Text' component is attached (by default) to the top-most object of the Button control. Simply press the 'Snap' button to snap the Button to its Text content. Custom padding around the button can be defined, but is set to the _Material Design_ values by default.
+
+***
 
 **Manually resizing the Button:**
 
