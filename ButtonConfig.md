@@ -25,6 +25,6 @@ A standard button that can be clicked in order to trigger an event. Includes Ink
 ***
 **shadows** (array) – The shadows that this script controls
 ***
-**shadowNormalSize** (int, range(0,3) ) – The size of the shadows when the button is not being interacted with
+**shadowNormalSize** (int) – The size of the shadows when the button is not being interacted with
 ***
-**shadowHoverSize** (int, range (0,3) ) – The size of the shadows when the button is hovered over / clicked on
+**shadowHoverSize** (int) – The size of the shadows when the button is hovered over / clicked on
