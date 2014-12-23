@@ -7,6 +7,8 @@ _Button examples:_
 
 ![Buttons Image](http://i.imgur.com/z89xqjR.jpg)
 
+***
+
 ### Options
 
 **Ink Blot Enabled** - Does clicking the button create InkBlots?
