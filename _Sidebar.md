@@ -1,3 +1,5 @@
 ### Controls
 
-### Components
+### Tools and Features
+
+### Misc
