@@ -36,18 +36,12 @@ _Button examples:_
 
 ### Features
 
-**To change Button contents:**
-
-The contents of a button (Text, or an icon for Round Buttons) are located as a child of the 'Button Layer' (default name) component.
-
-***
-
 **Auto-resizing the Button based on the Text contents:**
 
 It's fairly annoying to have to manually calculate and change the button's dimensions every time, so a 'Snap Button To Text' component is attached (by default) to the top-most object of the Button control. Simply press the 'Snap' button to snap the Button to its Text content. Custom padding around the button can be defined, but is set to the _Material Design_ values by default.
 
 ***
 
-**Manually resizing the Button:**
+### How-To
 
 If you want to manually resize the button, simply edit the RectTransform's _width_ and _height_ values of the top-most object of the Button control. You can also use the drag handles in the Scene View. Then, the Button's contents (usually Text or icon) can be resized separately.
