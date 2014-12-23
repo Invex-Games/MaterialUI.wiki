@@ -16,3 +16,20 @@ Then, select the MaterialUI package from wherever you downloaded it. Then, make 
 
 When freshly imported, your file structure should resemble something like this: ![this](http://i.imgur.com/6VGvFBH.jpg)
 (plus whatever else you've created/imported).
+
+### Creating MaterialUI Controls
+
+Currently,  the core MaterialUI controls consist of:
+
+- Buttons
+- Checkboxes
+- Panels
+- Radio Buttons
+- Selection Boxes
+- Sliders
+- Switches
+- Text Inputs
+
+There are two ways to create these components...
+
+1. From Unity's top menu
