@@ -6,3 +6,6 @@ The 'ButtonLayer' (default name) object hosts the [uGUI Button component](http:/
 _Button examples:_
 
 ![Buttons Image](http://i.imgur.com/z89xqjR.jpg)
+
+### Options and Settings
+
