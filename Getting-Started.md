@@ -20,6 +20,20 @@ When freshly imported, your file structure should resemble something like this: 
 
 ### Creating MaterialUI Controls
 
+There are two ways to create these components:
+
+1 - Unity's top menu
+![1 - Unity's top menu](http://i.imgur.com/vRfMs62.jpg)
+
+or
+
+2 - Right-clicking an object
+![2 - Right-clicking an object](http://i.imgur.com/DANVePs.jpg)
+
+(If a canvas isn't selected and none exists, don't worry! One will be created.)
+
+**And that's it!**
+
 Currently,  the core MaterialUI controls consist of:
 
 - Buttons
@@ -31,14 +45,4 @@ Currently,  the core MaterialUI controls consist of:
 - Switches
 - Text Inputs
 
-There are two ways to create these components...
-
-1 - Unity's top menu
-![1 - Unity's top menu](http://i.imgur.com/vRfMs62.jpg)
-
-or
-
-2 - Right-clicking an object
-![2 - Right-clicking an object](http://i.imgur.com/DANVePs.jpg)
-
-(If a canvas isn't selected and none exists, don't worry! One will be created.)
+Explore these pages to learn more about using them!
