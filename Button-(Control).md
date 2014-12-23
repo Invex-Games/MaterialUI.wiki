@@ -1,6 +1,6 @@
-_A raised button with default settings_:
+_Button examples:_
 
-![Button Image](http://i.imgur.com/v3eUjta.jpg) ![Flat Button Image](http://i.imgur.com/tQtsIhJ.jpg)
+![Buttons Image](http://i.imgur.com/z89xqjR.jpg)
 
 ### Description and Uses
 
