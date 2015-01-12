@@ -1,7 +1,7 @@
 ## Description and Uses
 
 The Checkbox is a control that can be toggled to change a variable or call a function.
-The 'Toggle' (default name) object contains the RippleConfig component, automatically giving the Checkbox dynamic ripple effects.
+The 'Toggle' (default name) object contains the RippleConfig component, automatically giving the Checkbox dynamic ripple effects. The Toggle component works just the same as in Unity's stock UI.
 
 ![A checkbox in action](http://i.imgur.com/DwhvKRI.gif)
 
