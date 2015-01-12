@@ -4,6 +4,7 @@ The Button, like its uGUI counterpart, acts as a clickable control, usually cont
 The 'ButtonLayer' (default name) object contains the RippleConfig and ShadowConfig components, automatically giving the Button dynamic ripple and shadow effects.
 
 ![Buttons Image](http://i.imgur.com/z89xqjR.jpg)
+![Buttons Image](http://gfycat.com/ElectricUniformCuttlefish)
 
 ***
 
