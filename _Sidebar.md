@@ -8,6 +8,20 @@
 
 [Checkbox](https://github.com/InvexGames/MaterialUI/wiki/Checkbox)
 
+[Switch](https://github.com/InvexGames/MaterialUI/wiki/Switch)
+
+[RadioGroup and RadioButtons](https://github.com/InvexGames/MaterialUI/wiki/RadioGroup-and-Radio-Buttons)
+
+[SelectionBox](https://github.com/InvexGames/MaterialUI/wiki/SelectionBox)
+
+[Slider](https://github.com/InvexGames/MaterialUI/wiki/Slider)
+
+[Text Input](https://github.com/InvexGames/MaterialUI/wiki/Text-Input)
+
+[Spinny Arrow](https://github.com/InvexGames/MaterialUI/wiki/Spinny-Arrow)
+
+[ToastControl and Toaster](https://github.com/InvexGames/MaterialUI/wiki/https://github.com/InvexGames/MaterialUI/wiki/ToastControl-and-Toaster)
+
 ## Tools and Features
 
 ## Misc
