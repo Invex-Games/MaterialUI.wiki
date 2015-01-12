@@ -3,7 +3,7 @@
 The Checkbox is a control that can be toggled to change a variable or call a function.
 The 'Toggle' (default name) object contains the RippleConfig component, automatically giving the Checkbox dynamic ripple effects.
 
-![Checkbox Image](http://i.imgur.com/UGx7itv.jpg)
+![Checkbox Image](http://zippy.gfycat.com/PleasedComplicatedAfricangoldencat.gif)
 
 ***
 
