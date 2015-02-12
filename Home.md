@@ -8,4 +8,4 @@ MaterialUI is a UI kit for Unity that follows Google's [official material design
 
 This wiki is still under initial construction.
 
-If you still don't know how to do something, feel free to [ask me personally!](mailto:dec.smith42@gmail.com)
+If you still don't know how to do something, feel free to [ask me personally!](dec.smith42@gmail.com)
