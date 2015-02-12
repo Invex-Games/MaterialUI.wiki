@@ -20,7 +20,11 @@
 
 [Spinny Arrow](https://github.com/InvexGames/MaterialUI/wiki/Spinny-Arrow)
 
-[ToastControl and Toaster](https://github.com/InvexGames/MaterialUI/wiki/https://github.com/InvexGames/MaterialUI/wiki/ToastControl-and-Toaster)
+[Nav Drawer](https://github.com/InvexGames/MaterialUI/wiki/Nav-Drawer)
+
+[App Bar](https://github.com/InvexGames/MaterialUI/wiki/App-Bar)
+
+[ToastControl and Toaster](https://github.com/InvexGames/MaterialUI/wiki/ToastControl-and-Toaster)
 
 ## Tools and Features
 
