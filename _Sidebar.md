@@ -26,7 +26,7 @@
 
 [ToastControl and Toaster](https://github.com/InvexGames/MaterialUI/wiki/ToastControl-and-Toaster)
 
-[Screens](https://github.com/InvexGames/MaterialUI/wiki/Screens)
+[Screen](https://github.com/InvexGames/MaterialUI/wiki/Screen)
 
 ## Tools and Components
 
@@ -38,4 +38,8 @@
 
 [MaterialUI Scaler](https://github.com/InvexGames/MaterialUI/wiki/MaterialUI-Scaler)
 
-## Misc
+## Methods/Concepts
+
+[Scaling](https://github.com/InvexGames/MaterialUI/wiki/Scaling)
+
+[Screens](https://github.com/InvexGames/MaterialUI/wiki/Screens)
