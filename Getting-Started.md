@@ -38,7 +38,6 @@ Currently,  the core MaterialUI controls consist of:
 
 - Buttons
 - Checkboxes
-- Panels
 - Radio Buttons
 - Selection Boxes
 - Sliders
