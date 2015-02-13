@@ -28,6 +28,14 @@
 
 [Screens](https://github.com/InvexGames/MaterialUI/wiki/Screens)
 
-## Tools and Features
+## Tools and Components
+
+[Ripples](https://github.com/InvexGames/MaterialUI/wiki/Ripples)
+
+[Shadows](https://github.com/InvexGames/MaterialUI/wiki/Shadows)
+
+[Sprite Swapper](https://github.com/InvexGames/MaterialUI/wiki/Sprite-Swapper)
+
+[MaterialUI Scaler](https://github.com/InvexGames/MaterialUI/wiki/MaterialUI-Scaler)
 
 ## Misc
