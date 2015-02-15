@@ -1,6 +1,8 @@
-##[(placeholder) Video tutorial here](http://youtu.be/u6JoKUxhu14)
+##Description and Uses
 
 ***
+
+_See [Scaling](https://github.com/InvexGames/MaterialUI/wiki/Scaling)_
 
 The sprite swapper component adds the ability for an image to use different sprites, depending on the scale factor. When used in conjunction with a MaterialUI Scaler, it allows for seamless transitions of high-quality assets, no matter the target form factor or resolution.
 
