@@ -26,13 +26,13 @@
 
 [ToastControl and Toaster](https://github.com/InvexGames/MaterialUI/wiki/ToastControl-and-Toaster)
 
-[Screen](https://github.com/InvexGames/MaterialUI/wiki/Screen)
-
 ## Tools and Components
 
 [Ripples](https://github.com/InvexGames/MaterialUI/wiki/Ripples)
 
 [Shadows](https://github.com/InvexGames/MaterialUI/wiki/Shadows)
+
+[Screen](https://github.com/InvexGames/MaterialUI/wiki/Screen)
 
 [Sprite Swapper](https://github.com/InvexGames/MaterialUI/wiki/Sprite-Swapper)
 
