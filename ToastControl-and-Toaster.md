@@ -2,7 +2,7 @@
 
 ToastControl is a static script, designed to assist with easily creating toast messages. Toaster is a script that utilizes ToastControl to create toasts - presenting a more visual/UnityEvent based system.
 
-[Toast demo to go here]
+![A toast popup in action](http://i.imgur.com/5SSduMw.gif)
 
 ***
 
