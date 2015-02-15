@@ -8,4 +8,5 @@ The shadow component adds the ability for an image to have a dynamic shadow, by 
 
 _A scaled sprite on an image object is swapped out at startup, for one that better matches the scaling factor/resolution (400%)_
 
+
 ![A SpriteSwapper and Image component](http://i.imgur.com/EDtRpn0.png)
