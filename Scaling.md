@@ -1,4 +1,4 @@
-##[Placeholder Video tutorial (not) here](http://placeholder)
+##[Video tutorial here](https://www.youtube.com/watch?v=_-7CTcWQWb4&feature=youtu.be)
 
 ***
 
