@@ -32,7 +32,7 @@
 
 [Shadows](https://github.com/InvexGames/MaterialUI/wiki/Shadows)
 
-[Screen](https://github.com/InvexGames/MaterialUI/wiki/Screen)
+[Screens](https://github.com/InvexGames/MaterialUI/wiki/Screens)
 
 [Sprite Swapper](https://github.com/InvexGames/MaterialUI/wiki/Sprite-Swapper)
 
