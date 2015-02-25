@@ -1,4 +1,4 @@
-##[Video tutorial here](http://placeholder)
+##[Placeholder Video tutorial (not) here](http://placeholder)
 
 ***
 
