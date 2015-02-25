@@ -32,8 +32,6 @@
 
 [Shadows](https://github.com/InvexGames/MaterialUI/wiki/Shadows)
 
-[Screens](https://github.com/InvexGames/MaterialUI/wiki/Screens)
-
 [Sprite Swapper](https://github.com/InvexGames/MaterialUI/wiki/Sprite-Swapper)
 
 [MaterialUI Scaler](https://github.com/InvexGames/MaterialUI/wiki/MaterialUI-Scaler)
